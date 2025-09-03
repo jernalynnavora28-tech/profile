@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jernalyn B. Navora — Professional Profile</title>
+  <meta name="description" content="Professional profile of Jernalyn B. Navora — developer and designer.">
+  <style>
+    /* ===== CSS Variables ===== */
+    :root {
+      --bg: linear-gradient(180deg, #000000, #1a1a1a, #2c2c2c, #3b2f2f, #4a3727, #5a4220, #705a2d, #b8860b);
+      --text: #f8f9fa;
+      --muted: #c0c0c0;
+      --accent: #d4af37; /* gold */
+      --card: rgba(255, 255, 255, 0.05);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background: var(--bg);
+      background-attachment: fixed;   /* fixed gradient wallpaper */
+      background-size: cover;
+      background-repeat: no-repeat;
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap { max-width: 920px; margin: 0 auto; padding: 28px; }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .brand { font-weight: 700; letter-spacing: 0.3px; }
+
+    nav a {
+      margin-left: 16px;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--accent); }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      padding: 80px 0;
+      text-align: center;
+    }
+
+    .hero h1 {
+      margin: 0 0 16px;
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-shadow: 0 0 8px rgba(212, 175, 55, 0.5);
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 1.1rem;
+      line-height: 1.6;
+      max-width: 65ch;
+      margin: 0 auto 24px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #000;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+    .btn:hover {
+      background: #ffd700;
+      transform: scale(1.05);
+    }
+
+    .muted { color: var(--muted); }
+
+    section { padding: 28px 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    /* ===== Card Styling ===== */
+    .card {
+      background: linear-gradient(135deg, rgba(192,192,192,0.25), rgba(128,128,128,0.15));
+      padding: 16px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: var(--text);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: var(--accent);
+      box-shadow: 0 6px 16px rgba(212,175,55,0.4), 0 0 12px rgba(192,192,192,0.35);
+    }
+
+    footer {
+      padding: 18px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width:680px) {
+      .wrap { padding: 16px; }
+      .hero { padding: 50px 0; }
+      nav a { margin-left: 8px; }
+      .hero h1 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- ===== Header ===== -->
+    <header>
+      <div style="display:flex;align-items:center;gap:12px">
+        <img src="assets/img_profile.jpg" alt="Avatar" width="64" height="64"
+             style="border-radius:12px;flex:0 0 64px;object-fit:cover"/>
+        <div>
+          <div class="brand">Jernalyn B. Navora</div>
+          <div class="muted" style="font-size:0.9rem">
+            Developer • Designer • Problem-solver • Caffeine-Addict
+          </div>
+        </div>
+      </div>
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#work">Fiction</a>
+        <a href="#shows">Shows</a>
+        <a href="#games">Games</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ===== Hero ===== -->
+      <section class="hero">
+        <h1>Hi — I'm Jernalyn B. Navora</h1>
+        <p class="lead">
+          I am a short minded, caffeine addicted, and brain fogged individual who learns by making
+          mistakes and analyzing what I did wrong, improving to gain experience from said mistakes.
+        </p>
+        <p><a class="btn" href="#contact">Get in touch</a></p>
+      </section>
+
+      <!-- ===== About ===== -->
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          I am a college student at HCCCI Surallah, currently learning the basics of different
+          coding languages to enhance my skills and become an IT Professional working with both
+          hardware and software.
+        </p>
+        <ul class="muted" style="padding-left:1rem;margin-top:12px">
+          <li>Location: Bario Cinco, Banga, South Cotabato</li>
+          <li>Addictions: Coffee, Cakes, Cookies, Leche flan</li>
+          <li>Interests: Music, Games, Camping</li>
+        </ul>
+      </section>
+
+      <!-- ===== Robots ===== -->
+      <section id="Robots">
+        <h2>Favourite Fictional Characters:</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="assets/Prime.jpeg" alt="Optimus Prime"
+                 style="width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3>Autobot: Optimus Prime</h3>
+            <p class="muted">
+              The heroic leader of the Autobots in the Transformers universe. Known for justice,
+              courage, and compassion, often acting as a protector of humanity.
+            </p>
+          </article>
+          <article class="card">
+            <img src="assets/Bumblebee.jpeg" alt="Bumblebee"
+                 style="width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3>Autobot: Bumblebee</h3>
+            <p class="muted">
+              Energetic and courageous scout, known for his loyalty and strong bond with humans.
+            </p>
+          </article>
+          <article class="card">
+            <img src="assets/Atom.jpeg" alt="Atom"
+                 style="width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3>Robot: Atom</h3>
+            <p class="muted">
+              From Real Steel, Atom is a resilient underdog boxing robot, symbolizing perseverance
+              and heart against all odds.
+            </p>
+          </article>
+          <article class="card">
+            <img src="assets/Noisy.jpeg" alt="Noisy boy"
+                 style="width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3>Real Steel: Noisy Boy</h3>
+            <p class="muted">
+              A purple, Japanese robot boxer from the movie Real Steel, created by Tak Mashido, known for its flashy design, samurai-inspired plating, and a voice-activated combat system. 
+            </p>
+          </article>
+          <article class="card">
+            <img src="assets/Wall-e.jpeg" alt="Wall-e"
+                 style="width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3>Pixar: Wall-e</h3>
+            <p class="muted">
+              A sentient trash-compacting robot, the last one left on a desolate, garbage-covered Earth, who develops a curious personality and a longing for companionship after 700 years of isolation. His lonely existence is disrupted by the arrival of EVE, a sleek probe, and he follows her across the galaxy, embarking on an adventure to find a new home for humanity and restore the planet.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== Shows ===== -->
+      <section id="shows">
+        <h2>Favorite Shows:</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="assets/TFP.jpeg" alt="Transformers Prime"
+                 style="width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3>Transformers Prime</h3>
+            <p class="muted">
+              Set after the war on their home planet Cybertron, the small Autobot team and their human allies uncover the Decepticons' plan to harvest Earth's Energon. The conflict brings together three human friends, Jack Darby, Miko Nakadai, and Rafael Esquivel, who become caught in the middle of the war and form bonds with the Autobots.
+            </p>
+          </article>
+          <article class="card">
+            <img src="assets/mlp.png" alt="My Little Pony"
+                 style="width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3>My Little Pony</h3>
+            <p class="muted">
+              On the animated series My Little Pony: Friendship Is Magic. It features the unicorn Twilight Sparkle and her friends — earth pony Applejack, pegasus Rainbow Dash, unicorn Rarity, pegasus Fluttershy, and earth pony Pinkie Pie — as they live in the kingdom of Equestria and embark on adventures to learn about the power of friendship. The series was developed by Lauren Faust and is known for its character development, detailed world-building, and focus on the "Elements of Harmony," which represent different facets of friendship.
+            </p>
+          </article>
+          <article class="card">
+            <img src="assets/jc adventures.jpeg" alt="Jackie Chan"
+                 style="width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3>Jackie Chan Adventures</h3>
+            <p class="muted">
+              A 2000 animated series following a fictionalized, archaeologist version of Jackie Chan who, with his adventurous niece Jade, battles supernatural threats using magical artifacts and martial arts.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== Games ===== -->
+      <section id="games">
+        <h2>Favorite Games:</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="assets/MGSV.jpeg" alt="Metal Gear"
+                 style="width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3>MGSV: The Phantom Pain</h3>
+            <p class="muted">
+              An open-world, tactical stealth-action game where players control Punished "Venom" Snake, who awakes from a nine-year coma to rebuild his private army, the Diamond Dogs, and seek revenge against the shadowy organization responsible for his near-destruction in the prologue game, Ground Zeroes.
+            </p>
+          </article>
+          <article class="card">
+            <img src="assets/AB.jpeg" alt="Arena Breakout"
+                 style="width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3>Arena Breakout</h3>
+            <p class="muted">
+              A next-gen immersive tactical looter shooter and extraction game on mobile, available on Google Play and Steam for PC. Players engage in high-risk, high-reward gameplay, focusing on shooting, looting for resources, and extracting from the map to win, not just defeating other players. 
+            </p>
+          </article>
+          <article class="card">
+            <img src="assets/Minecraft.jpeg" alt="Minecraft"
+                 style="width:100%;height:190px;object-fit:cover;border-radius:8px;margin-bottom:10px"/>
+            <h3>Minecraft</h3>
+            <p class="muted">
+              A timeless sandbox game for creativity and survival — every adventure feels new.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== Contact ===== -->
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>If you'd like to connect, feel free to reach out!</p>
+        <p>
+          <a href="mailto: jernalynnavora28@gmail.com">jernalynnavora28@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2025 Jernalyn B. Navora. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
